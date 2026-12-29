@@ -1,0 +1,2 @@
+Toolbox artwork uses brand icon paths from Simple Icons (https://simpleicons.org/).
+Other symbols are original illustrative icons. Brand names belong to their respective owners.
